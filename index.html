@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS True-Cost &amp; Renewal Calculators (2027) — W-9 eSign, AI Retouching ROI &amp; Year-2 Hike Checker</title>
+  <meta name="description" content="Free interactive 2027 SaaS cost calculators: test DocuSign 100-envelope W-9/1099 overages vs pdfFiller, Retouch4me perpetual vs Evoto credits, and 3-year software renewal jumps." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --border: #1f2937;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 32px 20px 64px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand-pill {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(24px, 3.4vw, 36px); margin: 10px 0 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 760px; margin: 0; font-size: 15px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h2 { font-size: 18px; margin: 0 0 6px; color: #fff; }
+    .card p.hint { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #d1d5db; }
+    input[type="range"], select {
+      width: 100%;
+      margin-bottom: 14px;
+      accent-color: var(--accent);
+    }
+    select {
+      background: #030712;
+      color: #fff;
+      border: 1px solid #374151;
+      padding: 9px 10px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .result-box {
+      background: #030712;
+      border: 1px solid #1f2937;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 8px 0 16px;
+      font-size: 13.5px;
+    }
+    .result-row { display: flex; justify-content: space-between; padding: 4px 0; }
+    .win { color: #34d399; font-weight: 700; }
+    .lose { color: #f87171; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #022c22;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 11px 14px;
+      border-radius: 9px;
+      font-size: 14px;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    .table-wrap {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      overflow-x: auto;
+    }
+    .search-input {
+      width: 100%;
+      max-width: 380px;
+      background: #030712;
+      border: 1px solid #374151;
+      color: #fff;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    td a { color: #34d399; text-decoration: none; font-weight: 600; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .tag-verified {
+      background: rgba(16,185,129,0.16);
+      color: #34d399;
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      margin-left: 6px;
+    }
+    .tag-std {
+      background: rgba(156,163,175,0.15);
+      color: #9ca3af;
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      margin-left: 6px;
+    }
+    footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; text-align: center; }
+    footer a { color: #34d399; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="brand-pill">Open-Source Micro-Tools · Updated Dec 2026 / Jan 2027</span>
+        <h1>SaaS True-Cost, Envelope Cap &amp; Renewal Calculators</h1>
+        <p class="sub">Zero-signup browser calculators built from audited checkout terms across 76 software tools. Test hidden Year-2 renewal jumps, W-9/1099 eSign overages, and per-photo AI credit break-even points before you subscribe.</p>
+      </div>
+      <div>
+        <a class="btn" href="https://testedbrief.com/plan-calculator/?utm_source=github_io_tools&amp;utm_medium=header" target="_blank" rel="noopener">Full 76-Tool Suite &rarr;</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Tool 1: Tax PDF & eSign Envelope Cap -->
+      <div class="card">
+        <div>
+          <h2>1. W-9 &amp; 1099 eSign Envelope Cap Calculator</h2>
+          <p class="hint">DocuSign Standard ($300/yr) caps users at 100 envelopes/year. Drag to see real annual tax/contract cost vs. cloud PDF editors.</p>
+          <label>Annual eSign Envelopes &amp; Tax Forms: <span id="envVal" class="win">180</span> / yr</label>
+          <input type="range" id="envRange" min="30" max="500" step="10" value="180" oninput="calcPdf()" />
+          <div class="result-box" id="pdfOut"></div>
+        </div>
+        <a class="btn" href="https://testedbrief.com/p/pdffiller/pricing/?utm_source=github_io_tools&amp;utm_medium=pdf_calc" target="_blank" rel="noopener">Verify pdfFiller 30-Day Free Trial + 60% Annual Deal &rarr;</a>
+      </div>
+
+      <!-- Tool 2: AI Photo Retouching Break-Even -->
+      <div class="card">
+        <div>
+          <h2>2. AI Portrait Retouching Break-Even Calculator</h2>
+          <p class="hint">Compare Evoto AI per-export credits (~$0.07/photo) against Retouch4me perpetual local Photoshop/Lightroom plugins (30% Winter Sale ends Jan 1).</p>
+          <label>Client Portraits Exported per Month: <span id="photoVal" class="win">350</span> photos/mo</label>
+          <input type="range" id="photoRange" min="50" max="2000" step="50" value="350" oninput="calcPhoto()" />
+          <div class="result-box" id="photoOut"></div>
+        </div>
+        <a class="btn" href="https://testedbrief.com/vs/retouch4me-vs-evoto-ai/?utm_source=github_io_tools&amp;utm_medium=retouch_calc" target="_blank" rel="noopener">Check Retouch4me 30% Off Winter Sale (Ends Jan 1) &rarr;</a>
+      </div>
+
+      <!-- Tool 3: 3-Year SaaS Renewal & Deal Estimator -->
+      <div class="card">
+        <div>
+          <h2>3. 3-Year SaaS Renewal &amp; Promo Savings Checker</h2>
+          <p class="hint">Select a software stack item to compare month-to-month billing vs. verified annual/multi-year partner checkout math.</p>
+          <label for="toolSel">Select Software Stack:</label>
+          <select id="toolSel" onchange="calcStack()">
+            <option value="nordvpn">NordVPN (2-Yr Intro vs Year-3 Renewal)</option>
+            <option value="notta">Notta AI Pro (Annual 40% Off vs Otter 90m Cap)</option>
+            <option value="invideo">InVideo AI (Annual + Code Admitad50)</option>
+            <option value="tapfiliate">Tapfiliate SaaS Affiliate (0% Tx Fee vs PRM)</option>
+            <option value="netwall">Netwall Anti-DDoS NVMe VPS</option>
+            <option value="clevguard">ClevGuard KidsGuard Pro (Parental Monitoring)</option>
+            <option value="homestyler">Homestyler Pro/Master (4K Interior Renders)</option>
+            <option value="parallels">Parallels Desktop Pro (M4 Mac 64GB vRAM)</option>
+            <option value="nordpass">NordPass Personal &amp; Family Vault</option>
+            <option value="preply">Preply 1-on-1 Language Tutors</option>
+          </select>
+          <div class="result-box" id="stackOut"></div>
+        </div>
+        <a class="btn" id="stackBtn" href="https://testedbrief.com/p/nordvpn/pricing/?utm_source=github_io_tools&amp;utm_medium=stack_calc" target="_blank" rel="noopener">Inspect Verified Tier &amp; Renewal Breakdown &rarr;</a>
+      </div>
+    </section>
+
+    <section class="table-wrap">
+      <h2 style="margin-top:0;">2027 Audited Software Pricing &amp; Verified Deal Directory (Top 36 Tools)</h2>
+      <input type="text" id="q" class="search-input" placeholder="Filter by brand, category, or OS (e.g. PDF, VPN, Mac, VPS, AI)..." oninput="filterRows()" />
+      <table id="dirTable">
+        <thead>
+          <tr>
+            <th>Brand</th>
+            <th>Category</th>
+            <th>Entry USD</th>
+            <th>2026–2027 Billing &amp; Verified Deal Rule</th>
+            <th>Audit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+          <td><strong>AdHeart</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Meta (Facebook, Instagram, Messenger</td>
+          <td class="mono">$53.00</td>
+          <td>Unlock Full Historical Facebook, Instagram & Mobile App Creative Search + Bulk HD Video Downloa</td>
+          <td><a href="https://testedbrief.com/p/adheart/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>CCleaner Professional</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Windows</td>
+          <td class="mono">$29.95</td>
+          <td>CCleaner Professional Automatic Driver Updater, Health Check & Browser Privacy Cleaner</td>
+          <td><a href="https://testedbrief.com/p/ccleaner/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>ClevGuard</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Parental Social-App Safety (KidsGuard Pro)</td>
+          <td class="mono">$9.16</td>
+          <td>Save up to 70% on Annual KidsGuard Pro Plans + Test Interactive Live Web Demo Free First</td>
+          <td><a href="https://testedbrief.com/p/clevguard/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Elementor Pro & Hosting</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Visual WordPress Page Builder, WooCommerce Theme Builder</td>
+          <td class="mono">$4.99</td>
+          <td>Elementor Pro Builder From $59/yr or All-in-One Google Cloud WordPress Hosting From $9.99/mo</td>
+          <td><a href="https://testedbrief.com/p/elementor/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Fiverr</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Fixed-Price Freelance Marketplace</td>
+          <td class="mono">$15.00</td>
+          <td>Hire Vetted Designers, Developers, Video Editors & US LLC/Trademark Pros With Locked Upfront Pr</td>
+          <td><a href="https://testedbrief.com/p/fiverr/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>hidemy.name VPN</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Account-Less Code-Login Privacy VPN With Chameleon DPI Obfuscati</td>
+          <td class="mono">$3.00</td>
+          <td>Claim a Free 24-Hour Numeric Access Test Code First + Save up to 65% on Annual Plans (30-Day Re</td>
+          <td><a href="https://testedbrief.com/p/hidemyname-vpn/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Homestyler</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>3D Interior Design</td>
+          <td class="mono">$4.90</td>
+          <td>15% Off 3/6/12-Month Memberships + Extra 10% Off Design Service</td>
+          <td><a href="https://testedbrief.com/p/homestyler/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>InVideo AI</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Agentic AI Video Editor</td>
+          <td class="mono">$10.00</td>
+          <td>50 Free First-Month AI Minutes + Up to 60% Off Annual Plans</td>
+          <td><a href="https://testedbrief.com/p/invideo/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>is*hosting</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Global NVMe KVM Virtual Private Servers (40+ Countries)</td>
+          <td class="mono">$5.59</td>
+          <td>Save up to 20% on Annual Billing (From $5.59/mo) + Automated Weekly VPS Backups Included Free</td>
+          <td><a href="https://testedbrief.com/p/ishosting/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Netwall</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>NVMe Cloud VPS, Dedicated Hosting</td>
+          <td class="mono">$6.00</td>
+          <td>Save on Annual NVMe Cloud VPS & Web Hosting (From ~$6/mo) + Always-On L3/L4/L7 DDoS Mitigation </td>
+          <td><a href="https://testedbrief.com/p/netwall/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>NordPass</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>XChaCha20 Zero-Knowledge Password</td>
+          <td class="mono">$1.49</td>
+          <td>Save over 50% on 2-Year NordPass Premium (~$1.49–$1.79/mo) or 6-User Family Vaults</td>
+          <td><a href="https://testedbrief.com/p/nordpass/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>NordVPN</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Audited No-Logs WireGuard (NordLynx) VPN</td>
+          <td class="mono">$3.09</td>
+          <td>Save up to 70%+ on NordVPN 2-Year Plans (~$3.09–$3.39/mo) Across 10 Simultaneous Devices</td>
+          <td><a href="https://testedbrief.com/p/nordvpn/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Notta AI</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>AI Meeting Transcription</td>
+          <td class="mono">$8.17</td>
+          <td>40% Off Official Annual Pro ($8.17/mo) & Business ($16.67/mo) + $0 Free Starter</td>
+          <td><a href="https://testedbrief.com/p/notta/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Parallels Desktop</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Microsoft-Authorized Windows 11</td>
+          <td class="mono">$99.99</td>
+          <td>14-Day Full-Featured Free Trial (No Card Needed) + 50% Off Verified Academic Subscriptions</td>
+          <td><a href="https://testedbrief.com/p/parallels/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>pdfFiller</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Full-Text Cloud PDF Editor, 35M+ Legal Form Library</td>
+          <td class="mono">$8.00</td>
+          <td>30-Day Full Free Trial + Save up to 60% on Annual Plans (From $8/mo · Includes 25M+ IRS W-9 & 1</td>
+          <td><a href="https://testedbrief.com/p/pdffiller/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Preply</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>1-on-1 Live Online Language, Business English</td>
+          <td class="mono">$10.00</td>
+          <td>1-on-1 Live Native Language Tutors From $10/hr + Free Replacement If Your First Trial Doesn't C</td>
+          <td><a href="https://testedbrief.com/p/preply/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Retouch4me</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>Online Services / Photography</td>
+          <td class="mono">$14.08</td>
+          <td>Official Winter Sale Live (Dec 16 – Jan 1): 30% Off All Plugins + 20 Free Cloud Retouches</td>
+          <td><a href="https://testedbrief.com/p/retouch4me/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Tapfiliate</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>SaaS</td>
+          <td class="mono">$74.00</td>
+          <td>14-Day Free Trial + Save 17% on Annual Plans ($74/mo) With 0% Platform Revenue Cut Forever</td>
+          <td><a href="https://testedbrief.com/p/tapfiliate/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Turbo VPN</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>One-Tap Mobile</td>
+          <td class="mono">$2.99</td>
+          <td>Save up to 72% on 2-Year Turbo VPN Premium (~$2.99/mo) Across 21,000+ Streaming & Gaming Server</td>
+          <td><a href="https://testedbrief.com/p/turbovpn/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>VectorStock</strong> <span class="tag-verified">Verified Deal</span></td>
+          <td>45M+ Dedicated Editable Vector Graphics, Icons</td>
+          <td class="mono">$1.00</td>
+          <td>Download Verified Editable EPS/SVG/AI Vectors at $1.00 Each (Prepaid Credits) or $0.69/Vector +</td>
+          <td><a href="https://testedbrief.com/p/vectorstock/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>AdGuard</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>System-Wide OS Ad Blocker, HTTPS/DNS Tracker Filter</td>
+          <td class="mono">$2.49</td>
+          <td>One-Time Lifetime License Available (3 Devices or 9-Device Family) + 60-Day Money-Back Guarante</td>
+          <td><a href="https://testedbrief.com/p/adguard/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Airalo</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Global Prepaid Travel</td>
+          <td class="mono">$4.50</td>
+          <td>Skip $12/Day Carrier Roaming: Prepaid Local, Regional & 130-Country Global 5G eSIMs From $4.50 </td>
+          <td><a href="https://testedbrief.com/p/airalo/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Alamy</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>350M+ Editorial, Historical, News</td>
+          <td class="mono">$19.99</td>
+          <td>Buy Single High-Res Editorial or Commercial Images On-Demand (From ~$20 Personal / ~$100 Commer</td>
+          <td><a href="https://testedbrief.com/p/alamy/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>AOMEI Backupper & Partition Assistant</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Windows Disk Cloning, OS Migration, Backup</td>
+          <td class="mono">$39.95</td>
+          <td>One-Time Lifetime Upgrades License ($69.95) Beats Recurring Backup Subscriptions</td>
+          <td><a href="https://testedbrief.com/p/aomei/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Bitdefender Total Security</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>AV-TEST Top-Rated Endpoint Antivirus, Ransomware Remediation</td>
+          <td class="mono">$3.33</td>
+          <td>First-Year Promotional Pricing Cuts 5-Device Total Security by ~50% + 30-Day Money-Back Guarant</td>
+          <td><a href="https://testedbrief.com/p/bitdefender/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Blinkist</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>15-Minute Nonfiction Book Audio</td>
+          <td class="mono">$8.34</td>
+          <td>7-Day Free Trial on Annual Plan + Complimentary 2nd Premium Seat to Share With a Friend/Partner</td>
+          <td><a href="https://testedbrief.com/p/blinkist/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Box</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Enterprise Cloud Content Management, Unlimited Storage</td>
+          <td class="mono">$15.00</td>
+          <td>Save 25% on Annual Business Plans + Unlimited Web Box Sign Included</td>
+          <td><a href="https://testedbrief.com/p/box/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>CapCut Pro</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Desktop, Mobile</td>
+          <td class="mono">$7.50</td>
+          <td>Desktop + Mobile + Web Pro Unlocked Under One CapCut Cloud Account</td>
+          <td><a href="https://testedbrief.com/p/capcut/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Cloudways</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Managed Cloud Hosting Platform for WordPress, WooCommerce</td>
+          <td class="mono">$11.00</td>
+          <td>Honest Hourly Pay-As-You-Go Billing + Unlimited WordPress Sites Per Cloud Server</td>
+          <td><a href="https://testedbrief.com/p/cloudways/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Coursera</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Accredited University Courses</td>
+          <td class="mono">$33.25</td>
+          <td>7-Day Free Trial on Coursera Plus ($59/mo) or 14-Day Money-Back Guarantee on $399/yr Annual Pas</td>
+          <td><a href="https://testedbrief.com/p/coursera/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>DocHub</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Cloud PDF Editor, Fillable Forms</td>
+          <td class="mono">$8.00</td>
+          <td>Unlimited Sign Requests at $10/mo Annual (vs. DocuSign's 100-Envelope Annual Cap)</td>
+          <td><a href="https://testedbrief.com/p/dochub/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Dolphin{anty}</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Anti-Detect Multi-Account Chromium Browser for Media Buyers</td>
+          <td class="mono">$0.00</td>
+          <td>10 Isolated Browser Profiles Free Forever + 20% Off 6-Month & Annual Team Plans</td>
+          <td><a href="https://testedbrief.com/p/dolphin-anty/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>EdrawMax & EdrawMind</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Microsoft Visio Alternative for Engineering Diagrams, Flowcharts</td>
+          <td class="mono">$8.25</td>
+          <td>$198 Perpetual License Beats Microsoft Visio Plan 2 ($180/Every Single Year) by Month 14</td>
+          <td><a href="https://testedbrief.com/p/edrawsoft/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Emergent</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Agentic AI Full-Stack Web</td>
+          <td class="mono">$17.00</td>
+          <td>Build Full-Stack Apps Free (10 Credits) or Save up to $396/yr on Annual Standard ($17/mo) & Pro</td>
+          <td><a href="https://testedbrief.com/p/emergent/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Envato Elements</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>Unlimited Creative Stock Video, Music, Templates</td>
+          <td class="mono">$16.50</td>
+          <td>Annual Plan Saves 57% ($16.50/mo vs. $39/mo) + Includes Envato AI Labs</td>
+          <td><a href="https://testedbrief.com/p/envato-elements/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr><tr>
+          <td><strong>Envato Market (ThemeForest & CodeCanyon)</strong> <span class="tag-std">Direct Rate</span></td>
+          <td>One-Time Perpetual WordPress Themes (ThemeForest)</td>
+          <td class="mono">$29.00</td>
+          <td>Weekly 30%–50% Off Featured WordPress Themes & CodeCanyon Plugins + Lifetime Updates Included</td>
+          <td><a href="https://testedbrief.com/p/envato-market/pricing/?utm_source=github_io_tools&utm_medium=index_table" target="_blank" rel="noopener">Audit &amp; Deal &rarr;</a></td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      Open-source dataset: <a href="./dataset/saas_renewal_price_index_2027.csv">Download Full 76-Tool CSV</a> · Audited &amp; maintained by <a href="https://testedbrief.com/" target="_blank" rel="noopener">TestedBrief Independent Software Research</a>.
+    </footer>
+  </div>
+
+  <script>
+    function calcPdf() {
+      const n = parseInt(document.getElementById('envRange').value, 10);
+      document.getElementById('envVal').textContent = n;
+      const docusign = 300 + Math.max(0, n - 100) * 3.5;
+      const acrobat = 239.88;
+      const pfBasic = 96;
+      const pfPrem = 180;
+      document.getElementById('pdfOut').innerHTML =
+        `<div class="result-row"><span>DocuSign Standard (100-cap):</span><span class="lose">$${docusign.toFixed(2)}/yr</span></div>` +
+        `<div class="result-row"><span>Adobe Acrobat Pro:</span><span>$${acrobat.toFixed(2)}/yr</span></div>` +
+        `<div class="result-row"><span>pdfFiller Basic (Edit + 35M Forms):</span><span class="win">$96.00/yr</span></div>` +
+        `<div class="result-row"><span>pdfFiller Premium (+signNow):</span><span class="win">$180.00/yr (Save $${(docusign - pfPrem).toFixed(0)})</span></div>`;
+    }
+
+    function calcPhoto() {
+      const m = parseInt(document.getElementById('photoRange').value, 10);
+      document.getElementById('photoVal').textContent = m;
+      const evoto24 = m * 24 * 0.07;
+      const r4m3 = 3 * 149 * 0.70; // 3 core plugins w/ 30% Winter Sale
+      const months = (r4m3 / (m * 0.07)).toFixed(1);
+      const diff = evoto24 - r4m3;
+      document.getElementById('photoOut').innerHTML =
+        `<div class="result-row"><span>Evoto AI Credits (24 mos):</span><span class="lose">$${evoto24.toFixed(0)}</span></div>` +
+        `<div class="result-row"><span>Retouch4me 3 Perpetual Plugins (30% Off):</span><span class="win">$${r4m3.toFixed(2)} once</span></div>` +
+        `<div class="result-row"><span>Break-Even Point:</span><span>Month ${months}</span></div>` +
+        `<div class="result-row"><span>2-Year Studio Difference:</span><span class="win">${diff >= 0 ? 'Save $' + diff.toFixed(0) : 'Credits cheaper below ~190/mo'}</span></div>`;
+    }
+
+    const STACK_DATA = {
+      nordvpn: { monthly2y: 311.76, promo2y: 81.00, note: "Up to 74% Off 2-Year Plan + 3 Months Extra (renewals jump at month 28 — set calendar reminder)", slug: "nordvpn" },
+      notta: { monthly2y: 335.76, promo2y: 215.76, note: "40% Off Annual Pro ($8.99/mo) · 5-hour single recording vs Otter's 90-min cutoff", slug: "notta" },
+      invideo: { monthly2y: 840.00, promo2y: 480.00, note: "Save up to 60% Annual + Code Admitad50 for 50% Extra First-Month AI Video Minutes", slug: "invideo" },
+      tapfiliate: { monthly2y: 2832.00, promo2y: 1780.00, note: "0% network transaction fee (saves $3,000+/yr vs 20% PRM override fees) + 14-day free trial", slug: "tapfiliate" },
+      netwall: { monthly2y: 432.00, promo2y: 288.00, note: "Always-on L3-L7 edge DDoS mitigation included + flat NVMe KVM renewal pricing", slug: "netwall" },
+      clevguard: { monthly2y: 959.76, promo2y: 219.98, note: "Annual KidsGuard Pro saves ~75% vs rolling $39.99 monthly renewals", slug: "clevguard" },
+      homestyler: { monthly2y: 456.00, promo2y: 216.00, note: "Cloud 4K interior GPU rendering without a $2,000 local RTX workstation", slug: "homestyler" },
+      parallels: { monthly2y: 259.98, promo2y: 239.98, note: "Pro Edition unlocks 64 GB vRAM & 18 vCPUs + CLI automation on 24GB+ M4 Macs", slug: "parallels" },
+      nordpass: { monthly2y: 119.52, promo2y: 35.76, note: "XChaCha20 zero-knowledge vault + passkey sync (~57% off 2-year bundle)", slug: "nordpass" },
+      preply: { monthly2y: 960.00, promo2y: 790.00, note: "0% commission on trial lesson + free tutor replacement guarantee + partner first-lesson discount", slug: "preply" }
+    };
+
+    function calcStack() {
+      const k = document.getElementById('toolSel').value;
+      const d = STACK_DATA[k];
+      const save = d.monthly2y - d.promo2y;
+      document.getElementById('stackOut').innerHTML =
+        `<div class="result-row"><span>24-Mo Rolling Monthly Cost:</span><span class="lose">$${d.monthly2y.toFixed(2)}</span></div>` +
+        `<div class="result-row"><span>24-Mo Audited Annual/Promo:</span><span class="win">$${d.promo2y.toFixed(2)} (Save $${save.toFixed(0)})</span></div>` +
+        `<div style="margin-top:8px;color:#9ca3af;font-size:12.5px;">${d.note}</div>`;
+      document.getElementById('stackBtn').href = `https://testedbrief.com/p/${d.slug}/pricing/?utm_source=github_io_tools&utm_medium=stack_calc`;
+    }
+
+    function filterRows() {
+      const q = document.getElementById('q').value.toLowerCase();
+      document.querySelectorAll('#dirTable tbody tr').forEach(tr => {
+        tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+
+    calcPdf();
+    calcPhoto();
+    calcStack();
+  </script>
+</body>
+</html>
