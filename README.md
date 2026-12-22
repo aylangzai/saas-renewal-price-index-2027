@@ -1,48 +1,54 @@
-# 2027 SaaS Renewal Price Hike, Envelope Cap & True-Cost Index (76 Audited Tools)
+# 2027 SaaS Renewal Hike, Perpetual License & Travel eSIM True-Cost Index (85 Audited Tools · 38 Active Deals)
 
-Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and zero-dependency browser calculators auditing **Year-1 intro rates vs. Year-2/Year-3 auto-renewal jumps**, hidden eSignature envelope caps, hardware vRAM throttles, and verified annual/perpetual discounts across 76 commercial software tools.
+Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and 5 interactive browser calculators auditing **Year-1 intro rates vs. Year-2 auto-renewal jumps**, DocuSign 100-envelope W-9/1099 caps, $12/day international carrier roaming fees, and one-time perpetual software break-even months across 85 tools.
 
-## Key 2026–2027 Buyer Findings
-- **W-9 & 1099 Tax PDF Trap**: DocuSign Standard (`$300/yr`) enforces a **100-envelope annual cap** even on annual plans. Freelancers and bookkeepers editing existing PDF text + collecting unlimited eSignatures cut 60%+ via [pdfFiller Annual Plans ($8–$15/mo + 35M IRS Forms)](https://testedbrief.com/p/pdffiller/pricing/).
-- **Per-Photo AI Credits vs. Perpetual Plugins**: Studios exporting 350+ portraits/month spend `$588–$840+` over 24 months on per-export credits (`Evoto AI`), whereas [Retouch4me's 30% Off Winter Sale (Ends Jan 1, 2027)](https://testedbrief.com/vs/retouch4me-vs-evoto-ai/) locks in one-time perpetual Photoshop/Lightroom plugins with `$0` Year-2 renewal.
-- **Apple Silicon M4 VM Throttle**: Parallels Desktop Standard hard-caps Windows 11 ARM VMs at **8 GB vRAM / 4 vCPUs** regardless of host memory; 24 GB–64 GB MacBook Pro owners require [Parallels Pro Edition](https://testedbrief.com/guides/run-windows-11-on-m4-mac-guide/).
-- **0% Transaction-Fee SaaS Referral Infrastructure**: High-GMV SaaS & Shopify brands avoid 20%–30% affiliate network override fees via [Tapfiliate ($0 transaction fee)](https://testedbrief.com/p/tapfiliate/pricing/) and always-on L3–L7 DDoS-mitigated hosting on [Netwall](https://testedbrief.com/p/netwall/pricing/) & [is*hosting (40+ countries)](https://testedbrief.com/p/ishosting/pricing/).
+## Live Interactive Calculators
+- **GitHub Pages Suite (`DR 98`)**: https://aylangzai.github.io/saas-renewal-price-index-2027/
+- **Netlify Micro-Tools Suite (`DR 95`)**: https://saas-truecost-tools.netlify.app/
+- **Full 6-Language Buying Briefs (EN / DE / FR / ES / PT / 繁中)**: https://testedbrief.com/deals/
 
-## Top 25 Audited Software Pricing & Renewal Rules (2027 Snapshot)
+## All 38 Verified Partner Deals & 2027 Renewal Rules
 
-| Software | Category | Entry USD | 2026–2027 Verified Billing & Renewal Rule | Full Audit |
+| Software Brand | Category | Entry USD | 2026–2027 Verified Billing, Renewal & Deal Rule | Full Audit |
 | :--- | :--- | :---: | :--- | :--- |
-| **AdHeart** | Meta (Facebook, Instagram, Messenger | `$53.00` | Unlock Full Historical Facebook, Instagram & Mobile App Creative Search + Bulk HD Video Do | [Tier & Renewal Audit](https://testedbrief.com/p/adheart/pricing/) |
-| **CCleaner Professional** | Windows | `$29.95` | CCleaner Professional Automatic Driver Updater, Health Check & Browser Privacy Cleaner | [Tier & Renewal Audit](https://testedbrief.com/p/ccleaner/pricing/) |
-| **ClevGuard** | Parental Social-App Safety (KidsGuard Pro) | `$9.16` | Save up to 70% on Annual KidsGuard Pro Plans + Test Interactive Live Web Demo Free First | [Tier & Renewal Audit](https://testedbrief.com/p/clevguard/pricing/) |
-| **Elementor Pro & Hosting** | Visual WordPress Page Builder, WooCommerce Theme Builder | `$4.99` | Elementor Pro Builder From $59/yr or All-in-One Google Cloud WordPress Hosting From $9.99/ | [Tier & Renewal Audit](https://testedbrief.com/p/elementor/pricing/) |
-| **Fiverr** | Fixed-Price Freelance Marketplace | `$15.00` | Hire Vetted Designers, Developers, Video Editors & US LLC/Trademark Pros With Locked Upfro | [Tier & Renewal Audit](https://testedbrief.com/p/fiverr/pricing/) |
-| **hidemy.name VPN** | Account-Less Code-Login Privacy VPN With Chameleon DPI Obfuscati | `$3.00` | Claim a Free 24-Hour Numeric Access Test Code First + Save up to 65% on Annual Plans (30-D | [Tier & Renewal Audit](https://testedbrief.com/p/hidemyname-vpn/pricing/) |
-| **Homestyler** | 3D Interior Design | `$4.90` | 15% Off 3/6/12-Month Memberships + Extra 10% Off Design Service | [Tier & Renewal Audit](https://testedbrief.com/p/homestyler/pricing/) |
-| **InVideo AI** | Agentic AI Video Editor | `$10.00` | 50 Free First-Month AI Minutes + Up to 60% Off Annual Plans | [Tier & Renewal Audit](https://testedbrief.com/p/invideo/pricing/) |
-| **is*hosting** | Global NVMe KVM Virtual Private Servers (40+ Countries) | `$5.59` | Save up to 20% on Annual Billing (From $5.59/mo) + Automated Weekly VPS Backups Included F | [Tier & Renewal Audit](https://testedbrief.com/p/ishosting/pricing/) |
-| **Netwall** | NVMe Cloud VPS, Dedicated Hosting | `$6.00` | Save on Annual NVMe Cloud VPS & Web Hosting (From ~$6/mo) + Always-On L3/L4/L7 DDoS Mitiga | [Tier & Renewal Audit](https://testedbrief.com/p/netwall/pricing/) |
-| **NordPass** | XChaCha20 Zero-Knowledge Password | `$1.49` | Save over 50% on 2-Year NordPass Premium (~$1.49–$1.79/mo) or 6-User Family Vaults | [Tier & Renewal Audit](https://testedbrief.com/p/nordpass/pricing/) |
-| **NordVPN** | Audited No-Logs WireGuard (NordLynx) VPN | `$3.09` | Save up to 70%+ on NordVPN 2-Year Plans (~$3.09–$3.39/mo) Across 10 Simultaneous Devices | [Tier & Renewal Audit](https://testedbrief.com/p/nordvpn/pricing/) |
-| **Notta AI** | AI Meeting Transcription | `$8.17` | 40% Off Official Annual Pro ($8.17/mo) & Business ($16.67/mo) + $0 Free Starter | [Tier & Renewal Audit](https://testedbrief.com/p/notta/pricing/) |
-| **Parallels Desktop** | Microsoft-Authorized Windows 11 | `$99.99` | 14-Day Full-Featured Free Trial (No Card Needed) + 50% Off Verified Academic Subscriptions | [Tier & Renewal Audit](https://testedbrief.com/p/parallels/pricing/) |
-| **pdfFiller** | Full-Text Cloud PDF Editor, 35M+ Legal Form Library | `$8.00` | 30-Day Full Free Trial + Save up to 60% on Annual Plans (From $8/mo · Includes 25M+ IRS W- | [Tier & Renewal Audit](https://testedbrief.com/p/pdffiller/pricing/) |
-| **Preply** | 1-on-1 Live Online Language, Business English | `$10.00` | 1-on-1 Live Native Language Tutors From $10/hr + Free Replacement If Your First Trial Does | [Tier & Renewal Audit](https://testedbrief.com/p/preply/pricing/) |
-| **Retouch4me** | Online Services / Photography | `$14.08` | Official Winter Sale Live (Dec 16 – Jan 1): 30% Off All Plugins + 20 Free Cloud Retouches | [Tier & Renewal Audit](https://testedbrief.com/p/retouch4me/pricing/) |
-| **Tapfiliate** | SaaS | `$74.00` | 14-Day Free Trial + Save 17% on Annual Plans ($74/mo) With 0% Platform Revenue Cut Forever | [Tier & Renewal Audit](https://testedbrief.com/p/tapfiliate/pricing/) |
-| **Turbo VPN** | One-Tap Mobile | `$2.99` | Save up to 72% on 2-Year Turbo VPN Premium (~$2.99/mo) Across 21,000+ Streaming & Gaming S | [Tier & Renewal Audit](https://testedbrief.com/p/turbovpn/pricing/) |
-| **VectorStock** | 45M+ Dedicated Editable Vector Graphics, Icons | `$1.00` | Download Verified Editable EPS/SVG/AI Vectors at $1.00 Each (Prepaid Credits) or $0.69/Vec | [Tier & Renewal Audit](https://testedbrief.com/p/vectorstock/pricing/) |
-| **AdGuard** | System-Wide OS Ad Blocker, HTTPS/DNS Tracker Filter | `$2.49` | One-Time Lifetime License Available (3 Devices or 9-Device Family) + 60-Day Money-Back Gua | [Tier & Renewal Audit](https://testedbrief.com/p/adguard/pricing/) |
-| **Airalo** | Global Prepaid Travel | `$4.50` | Skip $12/Day Carrier Roaming: Prepaid Local, Regional & 130-Country Global 5G eSIMs From $ | [Tier & Renewal Audit](https://testedbrief.com/p/airalo/pricing/) |
-| **Alamy** | 350M+ Editorial, Historical, News | `$19.99` | Buy Single High-Res Editorial or Commercial Images On-Demand (From ~$20 Personal / ~$100 C | [Tier & Renewal Audit](https://testedbrief.com/p/alamy/pricing/) |
-| **AOMEI Backupper & Partition Assistant** | Windows Disk Cloning, OS Migration, Backup | `$39.95` | One-Time Lifetime Upgrades License ($69.95) Beats Recurring Backup Subscriptions | [Tier & Renewal Audit](https://testedbrief.com/p/aomei/pricing/) |
-| **Bitdefender Total Security** | AV-TEST Top-Rated Endpoint Antivirus, Ransomware Remediation | `$3.33` | First-Year Promotional Pricing Cuts 5-Device Total Security by ~50% + 30-Day Money-Back Gu | [Tier & Renewal Audit](https://testedbrief.com/p/bitdefender/pricing/) |
-
-## Deep-Dive Seasonal & Technical Guides
-1. [IRS W-9 & 1099 Cloud PDF Editor & eSignature Cost Guide (2026–2027)](https://testedbrief.com/guides/irs-w9-1099-pdf-editor-esign-guide/)
-2. [Run Windows 11 ARM on M4 Mac: Parallels 8GB vRAM Cap vs. VMware Fusion](https://testedbrief.com/guides/run-windows-11-on-m4-mac-guide/)
-3. [Setting Up a Child's Holiday Smartphone: Screen Time Blind Spots vs. KidsGuard Pro](https://testedbrief.com/guides/new-christmas-phone-parental-controls/)
-4. [Interactive Multi-Year Software Plan & Renewal Calculator](https://testedbrief.com/plan-calculator/)
+| **2ndNumber.tel** | Private Virtual Phone Numbers, Business VoIP | `$6.99` | Instant Dedicated US, UK & Canada Virtual Phone Numbers for Business Calls, WhatsApp & SMS With | [Audit & Deal](https://testedbrief.com/p/2ndnumber/) |
+| **AdHeart** | Meta | `$53.00` | Search & Download 1 Billion+ Live & Historical Facebook/Instagram Video & Carousel Ads by Domai | [Audit & Deal](https://testedbrief.com/p/adheart/) |
+| **Airalo** | Global Prepaid Travel | `$4.50` | Airalo Prepaid Travel eSIMs From $4.50 — Instant 1-Tap App Install, Laptop Hotspot Tethering &  | [Audit & Deal](https://testedbrief.com/p/airalo/) |
+| **AISTLabs** | Multi-Model AI Video, Ad Creative | `$19.00` | Run Kling 4.0, Seedance 2.5, ElevenLabs & AI Product Ad Director in 1 Studio — Free Starter Cre | [Audit & Deal](https://testedbrief.com/p/aistlabs/) |
+| **Alamy** | 350M+ Editorial, Historical, News | `$19.99` | 350M+ Authentic Editorial, Archival & Commercial Photos — Pay Per Single Image With Zero Auto-R | [Audit & Deal](https://testedbrief.com/p/alamy/) |
+| **CCleaner Professional** | Windows | `$29.95` | Official CCleaner Professional Driver Updater, Health Check & Real-Time Junk Cleanup With 30-Da | [Audit & Deal](https://testedbrief.com/p/ccleaner/) |
+| **ClevGuard** | Parental Social-App Safety | `$9.16` | Save up to 70% on Annual KidsGuard Pro + Try Full Interactive Live Web Dashboard Demo Free Befo | [Audit & Deal](https://testedbrief.com/p/clevguard/) |
+| **EdrawMax & EdrawMind** | Microsoft Visio Alternative for Engineering Diagrams, Flow | `$8.25` | EdrawMax Cross-Platform Visio Alternative — $99/yr Annual or $198 One-Time Lifetime License (Sa | [Audit & Deal](https://testedbrief.com/p/edrawsoft/) |
+| **Elementor Pro & Hosting** | Visual WordPress Page Builder, WooCommerce Theme Builder | `$4.99` | Elementor Pro Builder From $59/yr or Google Cloud Managed WordPress Hosting From $9.99/mo (Clou | [Audit & Deal](https://testedbrief.com/p/elementor/) |
+| **Fiverr** | Fixed-Price Freelance Marketplace | `$15.00` | Fixed-Price Milestones & Escrow Protection Across Technical SEO, UI Design, Shopify Dev & Video | [Audit & Deal](https://testedbrief.com/p/fiverr/) |
+| **Geekbuying Tech Store** | Compact Ryzen/Intel Mini-PC Workstations, Portable USB-C M | `$139.00` | Geekbuying Direct Tech Deals — Intel N100 & Ryzen 7/9 Mini-PCs (From $139) + Portable USB-C Mon | [Audit & Deal](https://testedbrief.com/p/geekbuying/) |
+| **Govee Smart Studio Lighting** | Creator Studio Backdrop Lighting, Monitor Screen-Sync Bias | `$29.99` | Govee Official Store Deals — Cut Monitor Eye Strain & Upgrade YouTube/Zoom Studio Backdrops for | [Audit & Deal](https://testedbrief.com/p/govee/) |
+| **Hide Expert VPN** | One-Tap Mobile | `$2.99` | Hide Expert VPN — Minimalist Encrypted Wi-Fi & IP Privacy Across Phone and Laptop From ~$2.99/m | [Audit & Deal](https://testedbrief.com/p/hide-expert-vpn/) |
+| **hidemy.name VPN** | Account-Less Code-Login Privacy VPN With Chameleon DPI Obf | `$3.00` | Anonymous Activation-Code VPN (No Account Registration Required) + Multi-Year Savings & Router  | [Audit & Deal](https://testedbrief.com/p/hidemyname-vpn/) |
+| **Homestyler** | 3D Interior Design | `$4.90` | Start Designing 2D/3D Floor Plans Free in Browser + Save on Pro/Master Unlimited 4K & 8K Cloud  | [Audit & Deal](https://testedbrief.com/p/homestyler/) |
+| **HyperHost** | European NVMe Web Hosting, KVM Virtual Servers | `$3.17` | HyperHost Netherlands & EU NVMe Hosting (~$3.17/mo), KVM Linux/Windows RDP VPS & One-Time Etern | [Audit & Deal](https://testedbrief.com/p/hyperhost/) |
+| **InVideo AI** | Agentic AI Video Editor | `$10.00` | Generate Full Voiceover + Stock-Footage Videos From Text Prompts Free — Plus 20% Off Annual Pai | [Audit & Deal](https://testedbrief.com/p/invideo/) |
+| **is*hosting** | Global NVMe KVM Virtual Private Servers | `$5.59` | True KVM Linux & Windows VPS in 39+ Countries From $5.59/mo With Free Weekly Backups & Unmetere | [Audit & Deal](https://testedbrief.com/p/ishosting/) |
+| **iubenda** | Google-Certified CMP Cookie Banner, GDPR/CCPA Privacy Poli | `$5.99` | Mandatory EU/UK Consent Mode v2 Cookie Banner + 1,700+ Auto-Updated GDPR/CCPA Legal Clauses Fro | [Audit & Deal](https://testedbrief.com/p/iubenda/) |
+| **Karta** | B2B Virtual Corporate Visa Cards, Ad-Spend Controls | `$0.00` | Issue Isolated Virtual Corporate Visa Signature Cards (5 USDT/Card) From Self-Custodial USDC/US | [Audit & Deal](https://testedbrief.com/p/karta/) |
+| **Letisim** | Instant International Travel eSIM Data Plans | `$3.99` | Prepaid 4G/5G Travel Data eSIMs in 180+ Countries From ~$3.99 — Instant QR Setup, Keep Your Hom | [Audit & Deal](https://testedbrief.com/p/letisim/) |
+| **Multilogin** | Anti-Detect Multi-Account Browser | `$5.85` | New Pro 10 Tier From ~€5.85/mo (Annual) With 1 GB–10 GB Built-In Residential Proxy Traffic Incl | [Audit & Deal](https://testedbrief.com/p/multilogin/) |
+| **Netwall** | NVMe Cloud VPS, Dedicated Hosting | `$6.00` | Enterprise NVMe Cloud VPS & Web Hosting From ~$6/mo With Free Edge DDoS Mitigation & Flat Renew | [Audit & Deal](https://testedbrief.com/p/netwall/) |
+| **NordPass** | XChaCha20 Zero-Knowledge Password | `$1.49` | 30-Day Free Premium Trial + Over 50% Off 2-Year Individual & 6-User Family Password/Passkey Vau | [Audit & Deal](https://testedbrief.com/p/nordpass/) |
+| **NordVPN** | Audited No-Logs WireGuard | `$3.09` | Save 70%+ on 2-Year NordVPN Plans (~$3.09–$3.39/mo · 10 Devices · 5× Deloitte Audited) + 30-Day | [Audit & Deal](https://testedbrief.com/p/nordvpn/) |
+| **Notta AI** | AI Meeting Transcription | `$8.17` | Transcribe & Summarize Zoom, Teams, Meet & Bilingual Audio in 58 Languages — Free Starter Tier  | [Audit & Deal](https://testedbrief.com/p/notta/) |
+| **Parallels Desktop** | Microsoft-Authorized Windows 11 | `$99.99` | Run Windows 11 on M1–M4 Macs in 4 Minutes — 14-Day Free Trial (No Card Needed) + 50% Academic D | [Audit & Deal](https://testedbrief.com/p/parallels/) |
+| **pdfFiller** | Full-Text Cloud PDF Editor, 35M+ Legal Form Library | `$8.00` | 30-Day Free Trial + Save up to 60% Annual ($8–$15/mo) · Edit PDF Text, 35M+ IRS Forms & Bundled | [Audit & Deal](https://testedbrief.com/p/pdffiller/) |
+| **Preply** | 1-on-1 Live Online Language, Business English | `$10.00` | 1-on-1 Live Native Tutors in 50+ Languages From $10/hr — Protected by Preply's 100% Free Tutor  | [Audit & Deal](https://testedbrief.com/p/preply/) |
+| **ProHoster** | Unmetered Netherlands KVM VPS, DDoS-Filtered Web Hosting | `$3.50` | ProHoster Unmetered European Hosting & Full-Root KVM VPS From ~$3.50/mo — Zero Per-GB Bandwidth | [Audit & Deal](https://testedbrief.com/p/prohoster/) |
+| **PureVPN** | Always-On Audited WireGuard VPN With Dedicated IP | `$2.14` | PureVPN 2-Year WireGuard Plan (~$2.14/mo · 10 Devices · 31-Day Refund) + Optional Port Forwardi | [Audit & Deal](https://testedbrief.com/p/purevpn/) |
+| **Qustodio** | Cross-Platform Parental Control, Screen-Time | `$4.58` | Test Full Cross-Platform Screen-Time, YouTube & GPS Controls Free for 3 Days (Zero Credit Card  | [Audit & Deal](https://testedbrief.com/p/qustodio/) |
+| **Retouch4me** | Online Services / Photography | `$14.08` | Official 30% Off All Perpetual 3-Key Plugins ($101.50 Heal · $125.30 D&B) + 20 Free Cloud Credi | [Audit & Deal](https://testedbrief.com/p/retouch4me/) |
+| **Tapfiliate** | SaaS | `$74.00` | Launch Your Own SaaS/E-Commerce Affiliate Program in 15 Mins — 14-Day Free Trial + Save 17% Ann | [Audit & Deal](https://testedbrief.com/p/tapfiliate/) |
+| **Turbo VPN** | One-Tap Mobile | `$2.99` | 21,000+ Streaming & Gaming Servers Across 111 Countries Supporting Up to 10 Simultaneous Device | [Audit & Deal](https://testedbrief.com/p/turbovpn/) |
+| **Unihost** | Bare-Metal Dedicated Servers, GPU Servers | `$12.00` | Single-Tenant Xeon, Ryzen, EPYC & GPU Dedicated Servers With IPMI Root Console, Free Migration  | [Audit & Deal](https://testedbrief.com/p/unihost/) |
+| **VectorStock** | 45M+ Dedicated Editable Vector Graphics, Icons | `$1.00` | 50M+ Royalty-Free Editable EPS, SVG, AI & PDF Vector Illustrations — Pay Per Vector or Unlimite | [Audit & Deal](https://testedbrief.com/p/vectorstock/) |
+| **Wondershare Filmora** | Desktop | `$49.99` | Wondershare Filmora Desktop 4K AI Editor — $49.99/yr Annual or $79.99 One-Time Perpetual Licens | [Audit & Deal](https://testedbrief.com/p/wondershare/) |
 
 ---
-*Dataset maintained by [TestedBrief Editorial](https://testedbrief.com/). Full 76-tool CSV located in [`dataset/saas_renewal_price_index_2027.csv`](./dataset/saas_renewal_price_index_2027.csv).*
+*Maintained by [TestedBrief Independent Software Research](https://testedbrief.com/). Full 85-tool CSV in [`dataset/saas_renewal_price_index_2027.csv`](./dataset/saas_renewal_price_index_2027.csv).*
