@@ -1,4 +1,4 @@
-# 2027 SaaS Renewal Hike, Perpetual License & Travel eSIM True-Cost Index (85 Audited Tools · 38 Active Deals)
+# 2027 SaaS Renewal Hike, Perpetual License & Travel eSIM True-Cost Index (85 Audited Tools · 41 Active Deals)
 
 Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and 5 interactive browser calculators auditing **Year-1 intro rates vs. Year-2 auto-renewal jumps**, DocuSign 100-envelope W-9/1099 caps, $12/day international carrier roaming fees, and one-time perpetual software break-even months across 85 tools.
 
@@ -7,11 +7,12 @@ Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and 5 interact
 - **Netlify Micro-Tools Suite (`DR 95`)**: https://saas-truecost-tools.netlify.app/
 - **Full 6-Language Buying Briefs (EN / DE / FR / ES / PT / 繁中)**: https://testedbrief.com/deals/
 
-## All 38 Verified Partner Deals & 2027 Renewal Rules
+## All 41 Verified Partner Deals & 2027 Renewal Rules
 
 | Software Brand | Category | Entry USD | 2026–2027 Verified Billing, Renewal & Deal Rule | Full Audit |
 | :--- | :--- | :---: | :--- | :--- |
 | **2ndNumber.tel** | Private Virtual Phone Numbers, Business VoIP | `$6.99` | Instant Dedicated US, UK & Canada Virtual Phone Numbers for Business Calls, WhatsApp & SMS With | [Audit & Deal](https://testedbrief.com/p/2ndnumber/) |
+| **AdGuard** | System-Wide OS Ad Blocker, HTTPS/DNS Tracker Filter | `$2.49` | AdGuard OS-Wide Ad & Tracker Blocker (Win/Mac/iOS/Android) — $29.88/yr or One-Time Lifetime Lic | [Audit & Deal](https://testedbrief.com/p/adguard/) |
 | **AdHeart** | Meta | `$53.00` | Search & Download 1 Billion+ Live & Historical Facebook/Instagram Video & Carousel Ads by Domai | [Audit & Deal](https://testedbrief.com/p/adheart/) |
 | **Airalo** | Global Prepaid Travel | `$4.50` | Airalo Prepaid Travel eSIMs From $4.50 — Instant 1-Tap App Install, Laptop Hotspot Tethering &  | [Audit & Deal](https://testedbrief.com/p/airalo/) |
 | **AISTLabs** | Multi-Model AI Video, Ad Creative | `$19.00` | Run Kling 4.0, Seedance 2.5, ElevenLabs & AI Product Ad Director in 1 Studio — Free Starter Cre | [Audit & Deal](https://testedbrief.com/p/aistlabs/) |
@@ -25,9 +26,9 @@ Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and 5 interact
 | **Govee Smart Studio Lighting** | Creator Studio Backdrop Lighting, Monitor Screen-Sync Bias | `$29.99` | Govee Official Store Deals — Cut Monitor Eye Strain & Upgrade YouTube/Zoom Studio Backdrops for | [Audit & Deal](https://testedbrief.com/p/govee/) |
 | **Hide Expert VPN** | One-Tap Mobile | `$2.99` | Hide Expert VPN — Minimalist Encrypted Wi-Fi & IP Privacy Across Phone and Laptop From ~$2.99/m | [Audit & Deal](https://testedbrief.com/p/hide-expert-vpn/) |
 | **hidemy.name VPN** | Account-Less Code-Login Privacy VPN With Chameleon DPI Obf | `$3.00` | Anonymous Activation-Code VPN (No Account Registration Required) + Multi-Year Savings & Router  | [Audit & Deal](https://testedbrief.com/p/hidemyname-vpn/) |
-| **Homestyler** | 3D Interior Design | `$4.90` | Start Designing 2D/3D Floor Plans Free in Browser + Save on Pro/Master Unlimited 4K & 8K Cloud  | [Audit & Deal](https://testedbrief.com/p/homestyler/) |
+| **Homestyler** | 3D Interior Design | `$4.90` | Homestyler Pro+ ($6.80/mo) & Master+ Unlimited 4K Cloud Renders ($11.80/mo) — Save 15% With Cod | [Audit & Deal](https://testedbrief.com/p/homestyler/) |
 | **HyperHost** | European NVMe Web Hosting, KVM Virtual Servers | `$3.17` | HyperHost Netherlands & EU NVMe Hosting (~$3.17/mo), KVM Linux/Windows RDP VPS & One-Time Etern | [Audit & Deal](https://testedbrief.com/p/hyperhost/) |
-| **InVideo AI** | Agentic AI Video Editor | `$10.00` | Generate Full Voiceover + Stock-Footage Videos From Text Prompts Free — Plus 20% Off Annual Pai | [Audit & Deal](https://testedbrief.com/p/invideo/) |
+| **InVideo AI** | Agentic AI Video Editor | `$10.00` | InVideo AI Multi-Model Studio (Kling 4.0 + Seedance 2.5 + 16M Stock Clips) From $10/mo + 50 Bon | [Audit & Deal](https://testedbrief.com/p/invideo/) |
 | **is*hosting** | Global NVMe KVM Virtual Private Servers | `$5.59` | True KVM Linux & Windows VPS in 39+ Countries From $5.59/mo With Free Weekly Backups & Unmetere | [Audit & Deal](https://testedbrief.com/p/ishosting/) |
 | **iubenda** | Google-Certified CMP Cookie Banner, GDPR/CCPA Privacy Poli | `$5.99` | Mandatory EU/UK Consent Mode v2 Cookie Banner + 1,700+ Auto-Updated GDPR/CCPA Legal Clauses Fro | [Audit & Deal](https://testedbrief.com/p/iubenda/) |
 | **Karta** | B2B Virtual Corporate Visa Cards, Ad-Spend Controls | `$0.00` | Issue Isolated Virtual Corporate Visa Signature Cards (5 USDT/Card) From Self-Custodial USDC/US | [Audit & Deal](https://testedbrief.com/p/karta/) |
@@ -38,12 +39,14 @@ Open-source dataset (`dataset/saas_renewal_price_index_2027.csv`) and 5 interact
 | **NordVPN** | Audited No-Logs WireGuard | `$3.09` | Save 70%+ on 2-Year NordVPN Plans (~$3.09–$3.39/mo · 10 Devices · 5× Deloitte Audited) + 30-Day | [Audit & Deal](https://testedbrief.com/p/nordvpn/) |
 | **Notta AI** | AI Meeting Transcription | `$8.17` | Transcribe & Summarize Zoom, Teams, Meet & Bilingual Audio in 58 Languages — Free Starter Tier  | [Audit & Deal](https://testedbrief.com/p/notta/) |
 | **Parallels Desktop** | Microsoft-Authorized Windows 11 | `$99.99` | Run Windows 11 on M1–M4 Macs in 4 Minutes — 14-Day Free Trial (No Card Needed) + 50% Academic D | [Audit & Deal](https://testedbrief.com/p/parallels/) |
-| **pdfFiller** | Full-Text Cloud PDF Editor, 35M+ Legal Form Library | `$8.00` | 30-Day Free Trial + Save up to 60% Annual ($8–$15/mo) · Edit PDF Text, 35M+ IRS Forms & Bundled | [Audit & Deal](https://testedbrief.com/p/pdffiller/) |
+| **pdfFiller** | Full-Text Cloud PDF Editor, 35M+ Legal Form Library | `$8.00` | Edit Existing PDF Text + 35M IRS/Legal Forms + Unlimited signNow eSignatures From $8–$15/mo Bil | [Audit & Deal](https://testedbrief.com/p/pdffiller/) |
 | **Preply** | 1-on-1 Live Online Language, Business English | `$10.00` | 1-on-1 Live Native Tutors in 50+ Languages From $10/hr — Protected by Preply's 100% Free Tutor  | [Audit & Deal](https://testedbrief.com/p/preply/) |
 | **ProHoster** | Unmetered Netherlands KVM VPS, DDoS-Filtered Web Hosting | `$3.50` | ProHoster Unmetered European Hosting & Full-Root KVM VPS From ~$3.50/mo — Zero Per-GB Bandwidth | [Audit & Deal](https://testedbrief.com/p/prohoster/) |
+| **Proton Lumo** | Zero-Access Encrypted Privacy AI Assistant | `$9.99` | Proton Lumo — Confidential Swiss AI Assistant ($0 Free Tier, No Model Training & Encrypted Chat | [Audit & Deal](https://testedbrief.com/p/proton-lumo/) |
+| **Proton VPN** | Open-Source Swiss No-Logs VPN With Free Unlimited Data | `$4.49` | Proton VPN — 100% Unlimited-Data Free Tier or ~$4.49/mo 2-Year VPN Plus (10Gbps Streaming + Por | [Audit & Deal](https://testedbrief.com/p/proton-vpn/) |
 | **PureVPN** | Always-On Audited WireGuard VPN With Dedicated IP | `$2.14` | PureVPN 2-Year WireGuard Plan (~$2.14/mo · 10 Devices · 31-Day Refund) + Optional Port Forwardi | [Audit & Deal](https://testedbrief.com/p/purevpn/) |
 | **Qustodio** | Cross-Platform Parental Control, Screen-Time | `$4.58` | Test Full Cross-Platform Screen-Time, YouTube & GPS Controls Free for 3 Days (Zero Credit Card  | [Audit & Deal](https://testedbrief.com/p/qustodio/) |
-| **Retouch4me** | Online Services / Photography | `$14.08` | Official 30% Off All Perpetual 3-Key Plugins ($101.50 Heal · $125.30 D&B) + 20 Free Cloud Credi | [Audit & Deal](https://testedbrief.com/p/retouch4me/) |
+| **Retouch4me** | Online Services / Photography | `$14.08` | Lock In 30% Off Perpetual 3-Key Plugins ($101.50 Heal · $125.30 Dodge&Burn · $0/Photo Forever)  | [Audit & Deal](https://testedbrief.com/p/retouch4me/) |
 | **Tapfiliate** | SaaS | `$74.00` | Launch Your Own SaaS/E-Commerce Affiliate Program in 15 Mins — 14-Day Free Trial + Save 17% Ann | [Audit & Deal](https://testedbrief.com/p/tapfiliate/) |
 | **Turbo VPN** | One-Tap Mobile | `$2.99` | 21,000+ Streaming & Gaming Servers Across 111 Countries Supporting Up to 10 Simultaneous Device | [Audit & Deal](https://testedbrief.com/p/turbovpn/) |
 | **Unihost** | Bare-Metal Dedicated Servers, GPU Servers | `$12.00` | Single-Tenant Xeon, Ryzen, EPYC & GPU Dedicated Servers With IPMI Root Console, Free Migration  | [Audit & Deal](https://testedbrief.com/p/unihost/) |
